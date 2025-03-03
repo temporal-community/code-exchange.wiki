@@ -16,9 +16,9 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 | **Batch Orchestra** | Green |
 | **Microservice Orchestration** | #5 |
 
-# Teams
-| Team Name | Project Description | Team Members | Link to Stuff! |
-| ----------| ------------------- | ------------ | -------------- | 
+# Projects
+| Name | Description | Team Members | Link to Stuff! |
+| -----| ----------- | ------------ | -------------- | 
 | Code Exchange | A place for community-contributed Temporal code | @webchick, @dgorton | https://github.com/temporal-community/code-exchange |
 | ... | ... | ... | ... |
 | ... | ... | ... | ... |
