@@ -5,9 +5,16 @@ Join #replay-hackathon on https://t.mp/slack
 See [code exchange suggestions](https://github.com/temporal-community/code-exchange/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22code%20exchange%20suggestion%22) for suggestions of things to work on!
 
 # Themes
-* ...
-* ...
-* ...
+| Theme | Table |
+| ------| ------|
+| **AI** | Red |
+| **AI #2** | Pink |
+| **Visualization** | Gold |
+| **Finance** | Blue |
+| **Gaming** | Purple |
+| **Developer Experience** | Cyan |
+| **Batch Orchestra** | Green |
+| **Microservice Orchestration** | #5 |
 
 # Teams
 | Team name | Team members | Link to stuff! |
