@@ -25,6 +25,6 @@ We would love your [feedback](https://t.mp/replay25hs) on the event. :)
 | Auction | ... | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java | https://github.com/tomwheeler/hackathon-auction/ |
 | ... | ... | @ludmersoft | Python | https://github.com/ludmersoft/replay-hackaton |
 | Batch Orchestra | ... | @drewhoskins | Python | https://github.com/drewhoskins/batch-orchestra |
-| Visualization | GUI workflow execution visualizer & Workflow execution diff tool  | @kgrzebien, @rimellJames, @MarcosCela, @ludmersoft, @vitebski | Python, TypeScript | [diff-tooltool](https://github.com/vitebski/temporal-hackathon-2025-diff-tool)  |
+| Visualization | GUI workflow execution visualizer & Workflow execution diff tool  | @kgrzebien @rimellJames @MarcosCela @ludmersoft @vitebski | Python, TypeScript | [diff-tooltool](https://github.com/vitebski/temporal-hackathon-2025-diff-tool)  |
 | ... | ... | ... | ... | ... |
 
