@@ -20,8 +20,8 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 | Name | Description | Team Members | SDK  | Link |
 | -----| ----------- | ------------ | ---- | ---- | 
 | Code Exchange | A place for community-contributed Temporal code | @webchick, @dgorton | (various) | https://github.com/temporal-community/code-exchange |
-| Auction | ... | @tomwheeler @aqib1 @istvan-olah | Java | https://github.com/tomwheeler/hackathon-auction/ |
-| ... | ... | ... | ... | ... |
+| Auction | ... | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java | https://github.com/tomwheeler/hackathon-auction/ |
+| ... | ... | @ludmersoft | Python | https://github.com/ludmersoft/replay-hackaton |
 | ... | ... | ... | ... | ... |
 | ... | ... | ... | ... | ... |
 
