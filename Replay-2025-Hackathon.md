@@ -10,8 +10,11 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 * ...
 
 # Teams
-| Team name | Team members | Link |
+| Team name | Team members | Link to stuff! |
 | ----------| -------------| ---- |
 | Example Team | @webchick, @dgorton | https://github.com/temporal-community/code-exchange |
-
+| ... | ... | ... |
+| ... | ... | ... |
+| ... | ... | ... |
+| ... | ... | ... |
 
