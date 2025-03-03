@@ -22,6 +22,6 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 | Code Exchange | A place for community-contributed Temporal code | @webchick, @dgorton | (various) | https://github.com/temporal-community/code-exchange |
 | Auction | ... | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java | https://github.com/tomwheeler/hackathon-auction/ |
 | ... | ... | @ludmersoft | Python | https://github.com/ludmersoft/replay-hackaton |
-| ... | ... | ... | ... | ... |
+| Batch Orchestra | ... | @drewhoskins | Python | https://github.com/drewhoskins/batch-orchestra |
 | ... | ... | ... | ... | ... |
 
