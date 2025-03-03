@@ -17,11 +17,11 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 | **Microservice Orchestration** | #5 |
 
 # Projects
-| Name | Description | Team Members | Link to Stuff! |
-| -----| ----------- | ------------ | -------------- | 
-| Code Exchange | A place for community-contributed Temporal code | @webchick, @dgorton | https://github.com/temporal-community/code-exchange |
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
-| ... | ... | ... | ... |
+| Name | Description | Team Members | SDK  | Link |
+| -----| ----------- | ------------ | ---- | ---- | 
+| Code Exchange | A place for community-contributed Temporal code | @webchick, @dgorton | (various) | https://github.com/temporal-community/code-exchange |
+| Auction | ... | @tomwheeler @aqib1 @istvan-olah | Java | https://github.com/tomwheeler/hackathon-auction/ |
+| ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
+| ... | ... | ... | ... | ... |
 
