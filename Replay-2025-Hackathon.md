@@ -17,11 +17,11 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 | **Microservice Orchestration** | #5 |
 
 # Teams
-| Team name | Team members | Link to stuff! |
+| Team name | Project Description | Team members | Link to stuff! |
 | ----------| -------------| ---- |
-| Example Team | @webchick, @dgorton | https://github.com/temporal-community/code-exchange |
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
-| ... | ... | ... |
+| Example Team | Code Exchange: A place for community-contributed Temporal code | @webchick, @dgorton | https://github.com/temporal-community/code-exchange |
+| ... | ... | ... | ... |
+| ... | ... | ... | ... |
+| ... | ... | ... | ... |
+| ... | ... | ... | ... |
 
