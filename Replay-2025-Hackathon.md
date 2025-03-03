@@ -4,6 +4,8 @@ Join #replay-hackathon on https://t.mp/slack
 
 See [code exchange suggestions](https://github.com/temporal-community/code-exchange/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22code%20exchange%20suggestion%22) for suggestions of things to work on!
 
+We would love your [feedback](https://t.mp/replay25hs) on the event. :)
+
 # Themes
 | Theme | Table |
 | ------| ------|
