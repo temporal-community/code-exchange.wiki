@@ -18,7 +18,7 @@ See [code exchange suggestions](https://github.com/temporal-community/code-excha
 
 # Teams
 | Team name | Project Description | Team members | Link to stuff! |
-| ----------| -------------| ---- |
+| ----------| ------------------- | ------------ | -------------- | 
 | Example Team | Code Exchange: A place for community-contributed Temporal code | @webchick, @dgorton | https://github.com/temporal-community/code-exchange |
 | ... | ... | ... | ... |
 | ... | ... | ... | ... |
