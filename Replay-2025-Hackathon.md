@@ -4,11 +4,11 @@ Join #replay-hackathon on [Temporal Community Slack](https://t.mp/slack)
 
 See [code exchange suggestions](https://github.com/temporal-community/code-exchange/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22code%20exchange%20suggestion%22) for suggestions of things to work on. (and/or [suggest a project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-suggestion.yml))
 
-Built something cool? [submit your project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-submission.yml) to the Code Exchange!
-
-PS: We would really love your [feedback](https://t.mp/replay25hs) on the event. :)
-
 # Themes
+The day began with folks pitching their ideas of things to work on, a round of voting, and clustering like projects together into "themes"
+
+![A list of project ideas grouped into themes](https://github.com/user-attachments/assets/e662b317-1dc2-4299-8e37-6c16fbd99cd5)
+
 | Theme | Table |
 | ------| ------|
 | **AI** | Red |
@@ -21,13 +21,28 @@ PS: We would really love your [feedback](https://t.mp/replay25hs) on the event. 
 | **Microservice Orchestration** | #5 |
 
 # Projects
+At the end of the day, brave souls could raise their hand to give demos on what they'd worked on.
+
+![List of demos](https://github.com/user-attachments/assets/f173c697-c6d9-414f-a938-baed8c29edfc)
+
+
 | Name | Description | Team Members | SDK  | Link |
 | -----| ----------- | ------------ | ---- | ---- | 
 | Code Exchange | A place for community-contributed Temporal code | @webchick, @mattpyle, ... | (various) | https://github.com/temporal-community/code-exchange |
-
+| Batch Orchestra: Visualizer | ... | @drewhoskins, ... | Python | |
+| Batch Orchestra: Map Reduce | ... | @drewhoskins, ... | Python | |
+| GUI workflow execution visualizer | Generates a flowchart that shows you where in your business logic your Temporal workflow is running | @kgrzebien @rimellJames @MarcosCela @ludmersoft @vitebski | Python, TypeScript | https://github.com/ludmersoft/replay-hackaton 
+| Workflow execution diff tool | Generates a visual "diff" of what happened between two workflow runs | @kgrzebien @rimellJames @MarcosCela @ludmersoft @vitebski | https://github.com/vitebski/temporal-hackathon-2025-diff-tool
+| Slack Support Bot | ... | @itayd, ... | Python | ... |
+| Social Media Sentiment Analyzer | A real-time sentiment analysis system built with Temporal.io that monitors and analyzes content from Reddit and Twitter, storing results in Google Sheets. | [@PauloFavero](https://github.com/PauloFavero), [@vickyzhoujy](https://github.com/vickyzhoujy) | Python | https://github.com/PauloFavero/sentiment-crawler |
+| Slack Intelligent Agenda | | | | |
+| Smart Planner | | | | |
+| AI Code Edit Loop | | | | |
 | Auction | ... | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java | https://github.com/tomwheeler/hackathon-auction/ |
-| ... | ... | @ludmersoft | Python | https://github.com/ludmersoft/replay-hackaton |
-| Batch Orchestra | ... | @drewhoskins | Python | https://github.com/drewhoskins/batch-orchestra |
-| Visualization | GUI workflow execution visualizer & Workflow execution diff tool  | @kgrzebien @rimellJames @MarcosCela @ludmersoft @vitebski | Python, TypeScript | [diff-tooltool](https://github.com/vitebski/temporal-hackathon-2025-diff-tool)  |
-| ... | ... | ... | ... | ... |
 
+
+# What next?
+
+Built something cool? [submit your project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-submission.yml) to the Code Exchange!
+
+PS: We would really love your [feedback](https://t.mp/replay25hs) on the event. :)
