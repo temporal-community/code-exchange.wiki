@@ -1,8 +1,8 @@
 This is the event coordination wiki page for the [Replay 2025](https://replay.temporal.io/) [Hackathon](https://replay.temporal.io/schedule/hackathon)!
 
-Join #replay-hackathon on [Temporal Community Slack](https://t.mp/slack)
+<img src="https://github.com/user-attachments/assets/69839bbc-c3ac-44ef-829e-40129440f36b" alt="A crowd gathers to hear demos" width="400" />
 
-See [code exchange suggestions](https://github.com/temporal-community/code-exchange/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22code%20exchange%20suggestion%22) for suggestions of things to work on. (and/or [suggest a project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-suggestion.yml))
+Over 60 community members gathered for this day-long event.
 
 # Themes
 The day began with folks pitching their ideas of things to work on, a round of voting, and clustering like projects together into "themes"
@@ -39,9 +39,11 @@ At the end of the day, brave souls could raise their hand to give demos on what 
 | AI Code Edit Loop | | | Go, Python | |
 | Temporal Auction System | An auctioning demo to showcase a workflow using signals, queries and a codec server for encryption in the Java SDK. The system manages bid submissions and tracks bid history in a reliable and fault tolerant way. | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java, TypeScript | https://github.com/tomwheeler/hackathon-auction/ (backend) https://github.com/JeromeIllgner/replay-hackathon (frontend) |
 
-
 # What next?
 
-Built something cool? [Submit your project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-submission.yml) to the Code Exchange!
+* Join #replay-hackathon on [Temporal Community Slack](https://t.mp/slack)
+* See [code exchange suggestions](https://github.com/temporal-community/code-exchange/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22code%20exchange%20suggestion%22) for suggestions of things to work on.
+* [Suggest a project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-suggestion.yml) you'd like to see.
+* Built something cool? [Submit your project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-submission.yml) to the Code Exchange!
 
-PS: We would really love your [feedback](https://t.mp/replay25hs) on the event. :)
+PS: We would **really** appreciate your [feedback](https://t.mp/replay25hs) on the event. :)
