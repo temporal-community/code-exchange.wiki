@@ -36,7 +36,7 @@ At the end of the day, brave souls could raise their hand to give demos on what 
 | Social Media Sentiment Analyzer | A real-time sentiment analysis system built with Temporal.io that monitors and analyzes content from Reddit and Twitter, storing results in Google Sheets. | [PauloFavero](https://github.com/PauloFavero), [vickyzhoujy](https://github.com/vickyzhoujy) | Python | https://github.com/PauloFavero/sentiment-crawler |
 | Slack Intelligent Agenda | | | | |
 | Smart Planner | | | | |
-| AI Code Edit Loop | | | Go, Python | |
+| AI Code Edit Loop | ... | [BrunodsLilly](https://github.com/BrunodsLilly), [Saiteja-Reddy](https://github.com/Saiteja-Reddy) | Go, Python | https://github.com/BrunodsLilly/ReplayAgent |
 | Temporal Auction System | An auctioning demo to showcase a workflow using signals, queries and a codec server for encryption in the Java SDK. The system manages bid submissions and tracks bid history in a reliable and fault tolerant way. | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java, TypeScript | https://github.com/tomwheeler/hackathon-auction/ (backend) https://github.com/JeromeIllgner/replay-hackathon (frontend) |
 
 # What next?
