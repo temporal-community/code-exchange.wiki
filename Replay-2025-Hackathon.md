@@ -28,21 +28,20 @@ At the end of the day, brave souls could raise their hand to give demos on what 
 
 | Name | Description | Team Members | SDK  | Link |
 | -----| ----------- | ------------ | ---- | ---- | 
-| Code Exchange | A place for community-contributed Temporal code | @webchick, @mattpyle, ... | (various) | https://github.com/temporal-community/code-exchange |
-| Batch Orchestra: Visualizer | ... | @drewhoskins, ... | Python | |
-| Batch Orchestra: Map Reduce | ... | @drewhoskins, ... | Python | |
+| Code Exchange | A place for community-contributed Temporal code | [webchick](https://github.com/webchick), [mattpyle](https://github.com/mattpyle), ... | (various) | https://temporal.io/code-exchange |
+| Batch Orchestra | Batch Orchestra is an easy-to-use library for reliably and scalably performing many like operations such as DB migrations and periodic batch jobs. | [drewhoskins](https://github.com/drewhoskins), [charliemoriarty](https://github.com/charliemoriarty), [arlyon](https://github.com/arlyon) | Python | https://github.com/drewhoskins/batch-orchestra |
 | GUI workflow execution visualizer | Generates a flowchart that shows you where in your business logic your Temporal workflow is running | @kgrzebien @rimellJames @MarcosCela @ludmersoft @vitebski | Python, TypeScript | https://github.com/ludmersoft/replay-hackaton 
 | Workflow execution diff tool | Generates a visual "diff" of what happened between two workflow runs | @kgrzebien @rimellJames @MarcosCela @ludmersoft @vitebski | https://github.com/vitebski/temporal-hackathon-2025-diff-tool
 | Slack Support Bot | ... | @itayd, ... | Python | ... |
-| Social Media Sentiment Analyzer | A real-time sentiment analysis system built with Temporal.io that monitors and analyzes content from Reddit and Twitter, storing results in Google Sheets. | [@PauloFavero](https://github.com/PauloFavero), [@vickyzhoujy](https://github.com/vickyzhoujy) | Python | https://github.com/PauloFavero/sentiment-crawler |
+| Social Media Sentiment Analyzer | A real-time sentiment analysis system built with Temporal.io that monitors and analyzes content from Reddit and Twitter, storing results in Google Sheets. | [PauloFavero](https://github.com/PauloFavero), [vickyzhoujy](https://github.com/vickyzhoujy) | Python | https://github.com/PauloFavero/sentiment-crawler |
 | Slack Intelligent Agenda | | | | |
 | Smart Planner | | | | |
 | AI Code Edit Loop | | | | |
-| Auction | ... | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java | https://github.com/tomwheeler/hackathon-auction/ |
+| Auction | ... | @tomwheeler @aqib1 @istvan-olah @anuragprajapat | Java | https://github.com/tomwheeler/hackathon-auction/ (backend) https://github.com/JeromeIllgner/replay-hackathon (frontend) |
 
 
 # What next?
 
-Built something cool? [submit your project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-submission.yml) to the Code Exchange!
+Built something cool? [Submit your project](https://github.com/temporal-community/code-exchange/issues/new?template=code-exchange-submission.yml) to the Code Exchange!
 
 PS: We would really love your [feedback](https://t.mp/replay25hs) on the event. :)
