@@ -1,6 +1,6 @@
 This is the event coordination wiki page for the [Replay 2025](https://replay.temporal.io/) [Hackathon](https://replay.temporal.io/schedule/hackathon)!
 
-<img src="https://github.com/user-attachments/assets/69839bbc-c3ac-44ef-829e-40129440f36b" alt="A crowd gathers to hear demos" width="400" />
+<img src="https://github.com/user-attachments/assets/69839bbc-c3ac-44ef-829e-40129440f36b" alt="A crowd gathers to hear demos" width="600" />
 
 Over 60 community members gathered for this day-long event.
 
