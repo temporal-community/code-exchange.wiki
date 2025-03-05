@@ -38,7 +38,7 @@ At the end of the day, brave souls could raise their hand to give demos on what 
 | AI Code Edit Loop | ... | [BrunodsLilly](https://github.com/BrunodsLilly), [Saiteja-Reddy](https://github.com/Saiteja-Reddy) | Go, Python | https://github.com/BrunodsLilly/ReplayAgent |
 | Temporal Auction System | An auctioning demo to showcase a workflow using signals, queries and a codec server for encryption in the Java SDK. The system manages bid submissions and tracks bid history in a reliable and fault tolerant way. | [tomwheeler](https://github.com/tomwheeler), [istvan-olah](https://github.com/istvan-olah), [aqib1](https://github.com/aqib1), [anuragprajapat](https://github.com/anuragprajapat), [JeromeIllgner](https://github.com/JeromeIllgner) | Java, TypeScript | https://github.com/tomwheeler/hackathon-auction/ (backend) https://github.com/JeromeIllgner/replay-hackathon (frontend) |
 
-# What next?
+## What next?
 
 * Join #replay-hackathon on [Temporal Community Slack](https://t.mp/slack)
 * See [code exchange suggestions](https://github.com/temporal-community/code-exchange/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22code%20exchange%20suggestion%22) for suggestions of things to work on.
