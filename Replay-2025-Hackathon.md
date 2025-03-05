@@ -2,9 +2,9 @@ This is the event coordination wiki page for the [Replay 2025](https://replay.te
 
 <img src="https://github.com/user-attachments/assets/69839bbc-c3ac-44ef-829e-40129440f36b" alt="A crowd gathers to hear demos" width="600" />
 
-Over 60 community members gathered for this day-long event.
+Over 60 community members gathered for this day-long event of fun, learning, and mostly-controlled chaos. ;)
 
-# Themes
+## Themes
 The day began with folks pitching their ideas of things to work on, a round of voting, and clustering like projects together into "themes"
 
 <img src="https://github.com/user-attachments/assets/e662b317-1dc2-4299-8e37-6c16fbd99cd5" alt="A list of project ideas grouped into themes" width="400" />
@@ -20,11 +20,10 @@ The day began with folks pitching their ideas of things to work on, a round of v
 | **Batch Orchestra** | Green |
 | **Microservice Orchestration** | #5 |
 
-# Projects
-At the end of the day, brave souls could raise their hand to give demos on what they'd worked on.
+## Projects
+At the end of the day, brave souls could raise their hand to give demos on what they'd worked on. And many did!
 
 <img src="https://github.com/user-attachments/assets/f173c697-c6d9-414f-a938-baed8c29edfc" alt="A list of project ideas grouped into themes" width="400" />
-
 
 | Name  | Description | Team Members | SDK  | Link |
 | ----- | ----------- | ------------ | ---- | ---- | 
